@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">task 2</string>
+    <string name="search">Поиск</string>
+    <string name="to_list">Список</string>
+    <string name="to_grid">Сетка</string>
+    <string name="add_picture">Добавить картинку</string>
+    <string name="clear_gallery">Очистить галерею</string>
+    <string name="image_exists">Изображение уже существует</string>
+</resources>
